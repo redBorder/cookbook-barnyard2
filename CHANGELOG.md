@@ -1,6 +1,13 @@
 cookbook-barnyard2 CHANGELOG
 ===============
 
+## 1.0.1
+
+  - Miguel Negrón
+    - [92df7f8] Merge pull request #26 from redBorder/feature/sbom
+  - manegron
+    - [92df7f8] Generate the SBOM and the vulnerability report of each release
+
 ## 1.0.0
 
   - manegron
