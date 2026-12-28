@@ -1,6 +1,6 @@
 Name: cookbook-barnyard2
 Version: %{__version}
-Release: %{__release}%{?dist}.1
+Release: %{__release}%{?dist}
 BuildArch: noarch
 Summary: cookbook to deploy barnyard2 in redborder environments
 
