@@ -1,6 +1,13 @@
 cookbook-barnyard2 CHANGELOG
 ===============
 
+## 1.0.2
+
+  - Miguel Negrón
+    - [a3d45cf] Merge pull request #27 from redBorder/bugfix/rpm_release
+  - manegron
+    - [a3d45cf] Use the same RPM release as the other cookbooks
+
 ## 1.0.1
 
   - Miguel Negrón
