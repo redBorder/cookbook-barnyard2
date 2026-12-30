@@ -1,6 +1,13 @@
 cookbook-barnyard2 CHANGELOG
 ===============
 
+## 1.0.4
+
+  - Miguel Negrón
+    - [baa4ec1] Merge pull request #32 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [df99be1] Update the pinned actions to their Node 24 versions
+
 ## 1.0.3
 
   - Miguel Negrón
