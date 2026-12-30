@@ -1,6 +1,13 @@
 cookbook-barnyard2 CHANGELOG
 ===============
 
+## 1.0.3
+
+  - Miguel Negrón
+    - [0f3f76a] Merge pull request #28 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [d0762e1] Pin the CI tools and restrict the workflow token
+
 ## 1.0.2
 
   - Miguel Negrón
