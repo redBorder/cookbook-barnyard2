@@ -1,6 +1,13 @@
 cookbook-barnyard2 CHANGELOG
 ===============
 
+## 1.0.5
+
+  - Miguel Negrón
+    - [a5a3467] Merge pull request #34 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [71febf9] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 1.0.4
 
   - Miguel Negrón
