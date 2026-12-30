@@ -80,9 +80,17 @@ action :add do
       end
     end
 
+    # Only the items that exist are loaded: there is no item of a kind of object until
+    # one is defined in the webui, and Chef logs an ERROR for each missing item it loads
+    begin
+      rbglobal_items = Chef::DataBag.load('rBglobal').keys
+    rescue
+      rbglobal_items = []
+    end
+
     %w(macs protocols services networks vlans).each do |ob|
       begin
-        ob_db = data_bag_item('rBglobal', ob)
+        ob_db = rbglobal_items.include?(ob) ? data_bag_item('rBglobal', ob) : nil
       rescue
         ob_db = nil
       end

@@ -1,6 +1,13 @@
 cookbook-barnyard2 CHANGELOG
 ===============
 
+## 1.1.0
+
+  - Miguel Negrón
+    - [77a2360] Merge pull request #35 from redBorder/improvement/#28039_objects_databag_errors
+  - manegron
+    - [f8f2d9e] Load only the object items of rBglobal that exist
+
 ## 1.0.5
 
   - Miguel Negrón
